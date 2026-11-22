@@ -1,5 +1,8 @@
 # web2gem
 
+> [!WARNING]
+> **本项目已归档，不再维护。** 由于依赖 Gemini Web 的内部协议，功能可能随时失效。代码仍按 MIT 许可证提供；如需持续维护的版本，请从 Fork 列表或社区中寻找替代实现。
+
 [English](README.md) | [简体中文](README.zh.md)
 
 轻量级 Gemini Web API 网关，兼容 OpenAI 和 Google Gemini 接口。可以将单文件 Worker 部署到 Cloudflare，也可以使用 Docker 自托管，并按需启用 API 鉴权和基于 Gemini cookie 的功能。

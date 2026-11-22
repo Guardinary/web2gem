@@ -1,5 +1,8 @@
 # web2gem
 
+> [!WARNING]
+> **This project is archived and no longer maintained.** It may stop working at any time because it relies on Gemini Web's internal protocol. The code remains available under the MIT license; please look for a maintained fork or community implementation if you need ongoing support.
+
 [English](README.md) | [简体中文](README.zh.md)
 
 Lightweight Gemini Web gateway with OpenAI-compatible and Google-compatible APIs. Deploy the single Worker bundle to Cloudflare or run it with Docker, with optional API authentication and Gemini cookie-backed features.
